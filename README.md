@@ -46,14 +46,26 @@ I am based across **Pakistan, the USA, and Europe** and enjoy learning with peop
 
 Since **2019**, I have kept learning alongside building. I continue to expand my knowledge through structured courses, independent projects, and practical experimentation, applying what I learn in hands-on work.
 
-My learning has included courses, programs, and hackathon participation associated with **Google, Meta, IBM, NVIDIA, NASA, the University of Illinois, MIT, Stanford, and LabLab.ai**. These represent learning and community participation, not degrees or employment with those organizations. I plan to add direct credential links so each course and completion can be checked individually.
+My learning has included courses, programs, and hackathon participation associated with the organizations below. These represent learning and community participation, not degrees or employment with them.
+
+<div align="center">
+  <a href="https://www.google.com/"><img src="https://cdn.simpleicons.org/google/4285F4" alt="Google" height="38" /></a> &nbsp;
+  <a href="https://about.meta.com/"><img src="https://cdn.simpleicons.org/meta/0866FF" alt="Meta" height="38" /></a> &nbsp;
+  <a href="https://www.ibm.com/"><img src="https://cdn.simpleicons.org/ibm/052FAD" alt="IBM" height="38" /></a> &nbsp;
+  <a href="https://www.nvidia.com/"><img src="https://cdn.simpleicons.org/nvidia/76B900" alt="NVIDIA" height="38" /></a> &nbsp;
+  <a href="https://www.nasa.gov/"><img src="https://cdn.simpleicons.org/nasa/0B3D91" alt="NASA" height="38" /></a> &nbsp;
+  <a href="https://illinois.edu/"><img src="https://cdn.simpleicons.org/illinois/13294B" alt="University of Illinois" height="38" /></a> &nbsp;
+  <a href="https://www.mit.edu/"><img src="https://cdn.simpleicons.org/mit/A31F34" alt="MIT" height="38" /></a> &nbsp;
+  <a href="https://www.stanford.edu/"><img src="https://cdn.simpleicons.org/stanford/8C1515" alt="Stanford" height="38" /></a> &nbsp;
+  <a href="https://lablab.ai/"><img src="https://lablab.ai/favicon.ico" alt="LabLab.ai" height="38" /></a>
+</div>
+
+I?ll add direct credential links as I organize them, so visitors can verify each course and completion.
 
 ## Company
 
 <div align="center">
-  <a href="https://grezorea.com/"><img alt="Grezorea" src="https://img.shields.io/badge/GREZOREA-AI%20%26%20Robotics-151515?style=for-the-badge&logoColor=white" /></a>
-  &nbsp;
-  <a href="https://www.linkedin.com/company/grezorea"><img alt="Grezorea on LinkedIn" src="https://img.shields.io/badge/Grezorea-Company-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://grezorea.com/"><strong>GREZOREA</strong></a> ? AI, robotics, and engineering
 </div>
 
 I am the **Founder of Grezorea**, a company working across AI, robotics, engineering, and digital products. I contribute to its direction and product development, bringing together applied AI, software infrastructure, and practical execution.
