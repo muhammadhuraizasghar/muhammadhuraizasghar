@@ -1,20 +1,10 @@
-﻿<div align="center">
-  <table width="100%" cellpadding="18" cellspacing="0" style="background:#20242b;border:1px solid #343a44;border-radius:18px;color:#f4f6f8;">
-    <tr>
-      <td width="30%" align="center" valign="middle">
-        <img src="profile/portrait-grid.png" alt="Muhammad Huraiz rendered as a red contribution-square portrait" width="250" />
-      </td>
-      <td width="70%" valign="middle">
-        <h1>Muhammad Huraiz</h1>
-        <h3>Senior AI Engineer · AI Systems · Full-Stack Engineering</h3>
-        <p>Designing autonomous agents, LLM workflows, and dependable software infrastructure.</p>
-        <p><b>USA · Pakistan · Europe</b></p>
-        <p><a href="https://www.linkedin.com/in/muhammadhuraizasghar">LinkedIn</a> &nbsp;·&nbsp; <a href="https://x.com/mhuraizasghar">X</a> &nbsp;·&nbsp; <a href="https://www.instagram.com/muhammad-huraiz-asghar">Instagram</a> &nbsp;·&nbsp; <a href="mailto:huraiz@grezorea.com">Email</a></p>
-      </td>
-    </tr>
-  </table>
+<div align="center">
+  <img src="profile/hero.png" alt="Muhammad Huraiz Asghar ? square portrait, Senior AI Engineer, AI Systems and Full-Stack Engineering" width="100%" />
 </div>
 
+<div align="center">
+  <a href="https://www.linkedin.com/in/muhammadhuraizasghar">LinkedIn</a>???<a href="https://x.com/mhuraizasghar">X</a>???<a href="https://www.instagram.com/muhammad-huraiz-asghar">Instagram</a>???<a href="mailto:huraiz@grezorea.com">Email</a>
+</div>
 ---
 
 ## Profile
