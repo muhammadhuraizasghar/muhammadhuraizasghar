@@ -49,15 +49,15 @@ Since **2019**, I have kept learning alongside building. I continue to expand my
 My learning has included courses, programs, and hackathon participation associated with the organizations below. These represent learning and community participation, not degrees or employment with them.
 
 <div align="center">
-  <a href="https://www.google.com/"><img src="https://cdn.simpleicons.org/google/4285F4" alt="Google" height="38" /></a> &nbsp;
-  <a href="https://about.meta.com/"><img src="https://cdn.simpleicons.org/meta/0866FF" alt="Meta" height="38" /></a> &nbsp;
-  <a href="https://www.ibm.com/"><img src="https://cdn.simpleicons.org/ibm/052FAD" alt="IBM" height="38" /></a> &nbsp;
-  <a href="https://www.nvidia.com/"><img src="https://cdn.simpleicons.org/nvidia/76B900" alt="NVIDIA" height="38" /></a> &nbsp;
-  <a href="https://www.nasa.gov/"><img src="https://cdn.simpleicons.org/nasa/0B3D91" alt="NASA" height="38" /></a> &nbsp;
-  <a href="https://illinois.edu/"><img src="https://cdn.simpleicons.org/illinois/13294B" alt="University of Illinois" height="38" /></a> &nbsp;
-  <a href="https://www.mit.edu/"><img src="https://cdn.simpleicons.org/mit/A31F34" alt="MIT" height="38" /></a> &nbsp;
-  <a href="https://www.stanford.edu/"><img src="https://cdn.simpleicons.org/stanford/8C1515" alt="Stanford" height="38" /></a> &nbsp;
-  <a href="https://lablab.ai/"><img src="https://lablab.ai/favicon.ico" alt="LabLab.ai" height="38" /></a>
+  <a href="https://www.google.com/"><img alt="Google" src="https://img.shields.io/badge/Google-FFFFFF?style=flat-square&logo=google&logoColor=4285F4" /></a>
+  <a href="https://about.meta.com/"><img alt="Meta" src="https://img.shields.io/badge/Meta-FFFFFF?style=flat-square&logo=meta&logoColor=0866FF" /></a>
+  <a href="https://www.ibm.com/"><img alt="IBM" src="https://img.shields.io/badge/IBM-FFFFFF?style=flat-square&logo=ibm&logoColor=052FAD" /></a>
+  <a href="https://www.nvidia.com/"><img alt="NVIDIA" src="https://img.shields.io/badge/NVIDIA-FFFFFF?style=flat-square&logo=nvidia&logoColor=76B900" /></a>
+  <a href="https://www.nasa.gov/"><img alt="NASA" src="https://img.shields.io/badge/NASA-FFFFFF?style=flat-square&logo=nasa&logoColor=0B3D91" /></a>
+  <a href="https://illinois.edu/"><img alt="University of Illinois" src="https://img.shields.io/badge/University_of_Illinois-FFFFFF?style=flat-square&logo=illinois&logoColor=13294B" /></a>
+  <a href="https://www.mit.edu/"><img alt="MIT" src="https://img.shields.io/badge/MIT-FFFFFF?style=flat-square&logo=mit&logoColor=A31F34" /></a>
+  <a href="https://www.stanford.edu/"><img alt="Stanford" src="https://img.shields.io/badge/Stanford-FFFFFF?style=flat-square&logo=stanford&logoColor=8C1515" /></a>
+  <a href="https://lablab.ai/"><img alt="LabLab.ai" src="https://img.shields.io/badge/LabLab.ai-FFFFFF?style=flat-square&logoColor=111111" /></a>
 </div>
 
 I?ll add direct credential links as I organize them, so visitors can verify each course and completion.
