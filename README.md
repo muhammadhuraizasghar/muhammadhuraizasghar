@@ -44,9 +44,21 @@ I am based across **Pakistan, the USA, and Europe** and enjoy learning with peop
 
 ## Learning journey
 
-Since **2019**, I have kept learning alongside building. I have earned **212 course and program certificates** and continue to expand my knowledge through structured study, independent projects, and practical experimentation.
+Since **2019**, I have kept learning alongside building. I continue to expand my knowledge through structured courses, independent projects, and practical experimentation, applying what I learn in hands-on work.
 
 My learning has included courses, programs, and hackathon participation associated with **Google, Meta, IBM, NVIDIA, NASA, the University of Illinois, MIT, Stanford, and LabLab.ai**. These represent learning and community participation, not degrees or employment with those organizations. I plan to add direct credential links so each course and completion can be checked individually.
+
+## Company
+
+<div align="center">
+  <a href="https://grezorea.com/"><img alt="Grezorea" src="https://img.shields.io/badge/GREZOREA-AI%20%26%20Robotics-151515?style=for-the-badge&logoColor=white" /></a>
+  &nbsp;
+  <a href="https://www.linkedin.com/company/grezorea"><img alt="Grezorea on LinkedIn" src="https://img.shields.io/badge/Grezorea-Company-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+</div>
+
+I am the **Founder of Grezorea**, a company working across AI, robotics, engineering, and digital products. I contribute to its direction and product development, bringing together applied AI, software infrastructure, and practical execution.
+
+[Visit Grezorea](https://grezorea.com/) ? [Grezorea on LinkedIn](https://www.linkedin.com/company/grezorea)
 
 ## Community
 
