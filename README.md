@@ -1,73 +1,63 @@
 <div align="center">
-  <img src="profile/hero.png" alt="Muhammad Huraiz Asghar ? square portrait, Senior AI Engineer, AI Systems and Full-Stack Engineering" width="100%" />
+  <img src="profile/hero.png" alt="Muhammad Huraiz Asghar ? square portrait, Senior AI Engineer" width="100%" />
 </div>
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/muhammadhuraizasghar">LinkedIn</a>???<a href="https://x.com/mhuraizasghar">X</a>???<a href="https://www.instagram.com/muhammad-huraiz-asghar">Instagram</a>???<a href="mailto:huraiz@grezorea.com">Email</a>
+  <a href="https://www.linkedin.com/in/muhammadhuraizasghar"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://x.com/mhuraizasghar"><img alt="X" src="https://img.shields.io/badge/X-111111?style=for-the-badge&logo=x&logoColor=white" /></a>
+  <a href="https://www.instagram.com/muhammad-huraiz-asghar"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-C13584?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+  <a href="mailto:huraiz@grezorea.com"><img alt="Email" src="https://img.shields.io/badge/Email-BB2430?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </div>
----
 
-## Profile
+## About me
 
-I’m **Muhammad Huraiz**, an AI engineer and full-stack builder with a Computer Science background from Air University. I build AI-enabled products and the systems behind them: from autonomous agent workflows and LLM applications to APIs, predictive models, and production-minded infrastructure.
+I am **Muhammad Huraiz Asghar**, a Senior AI Engineer and full-stack builder with a Computer Science background from Air University. I work on AI agents, LLM-powered workflows, predictive systems, and the software infrastructure that turns ideas into useful products.
 
-My approach combines experimentation with practical engineering. I care about making complex systems useful, understandable, and reliable, and I enjoy working across the product lifecycle—from defining a problem and prototyping a solution to refining and shipping it.
+My path has been shaped by curiosity, consistency, and a lot of hands-on practice. During intense stretches, I have put in **16-18 hour days**, often working late into the night to learn, build, debug, and make steady progress. I value the discipline behind that effort, while keeping the goal focused on sustainable growth and better engineering.
 
-**Core interests:** AI agents · LLM applications · Generative AI · Computer vision · Predictive modeling · Backend architecture · Full-stack product development
+I am based across **Pakistan, the USA, and Europe** and enjoy learning with people from different technical communities.
 
-## Technologies
+## Technologies I work with
 
 <div>
   <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
   <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111111" />
-  <img alt="HTML" src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img alt="HTML5" src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
   <img alt="PHP" src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
+  <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
+  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
+  <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
+  <img alt="React" src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+  <img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
+  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=111111" />
+  <img alt="OpenAI" src="https://img.shields.io/badge/LLM_Applications-412991?style=for-the-badge&logo=openai&logoColor=white" />
+  <img alt="Computer Vision" src="https://img.shields.io/badge/Computer_Vision-7B2CBF?style=for-the-badge" />
+  <img alt="AI Agents" src="https://img.shields.io/badge/AI_Agents-DB2777?style=for-the-badge" />
 </div>
 
-**Engineering:** APIs · backend services · full-stack applications · automation · system integration  
-**AI domains:** autonomous agents · LLM workflows · computer vision · predictive systems · generative AI
+**Areas I build in:** agentic workflows ? LLM applications ? computer vision ? predictive modeling ? APIs ? backend systems ? full-stack products ? automation ? generative AI
 
-## Selected Projects
+## Learning journey
 
-### [DeepVision](https://github.com/muhammadhuraizasghar/deepvision)
-A computer-vision prototype for understanding video and audio streams in real time, with generative capabilities for creating visual content from audio. Built to explore how perception and generation can work together in creative and interactive systems.
+Since **2019**, I have kept learning alongside building. I have earned **212 course and program certificates** and continue to expand my knowledge through structured study, independent projects, and practical experimentation.
 
-**Language:** Python · **Areas:** Computer vision, multimodal AI, generative media
+My learning has included courses, programs, and hackathon participation associated with **Google, Meta, IBM, NVIDIA, NASA, the University of Illinois, MIT, Stanford, and LabLab.ai**. These represent learning and community participation, not degrees or employment with those organizations. I plan to add direct credential links so each course and completion can be checked individually.
 
-### [O-12](https://github.com/muhammadhuraizasghar/O12)
-An AI language-model project exploring contextual understanding, reasoning, and automation. The project reflects my interest in building assistants that can support useful workflows and natural interactions.
+## Community
 
-**Areas:** Language models, AI product development, automation
+I believe strong engineering grows through both focused practice and generous communities. I take part in technical programs, hackathons, and builder communities to exchange ideas, learn from other perspectives, and build lasting connections across AI and software engineering.
 
-### [Media API Server](https://github.com/muhammadhuraizasghar/api-server-rmedia)
-An all-in-one media server and API project, bringing media-related functionality behind a TypeScript service interface.
+I am especially interested in meeting people working on **AI agents, LLM products, applied computer vision, developer tools, and practical software systems**. I value useful conversations, collaborative learning, and contributing to communities over collecting connections.
 
-**Language:** TypeScript · **Areas:** APIs, backend engineering, media
+## Get in touch
 
-### [WeatherGuard AI](https://github.com/muhammadhuraizasghar/weatherpredictionsystem)
-A weather-focused project designed around location-aware monitoring, forecasts, and timely alerts, with an AI-powered product experience.
+<a href="https://www.linkedin.com/in/muhammadhuraizasghar"><img alt="LinkedIn" src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
+<a href="https://x.com/mhuraizasghar"><img alt="X" src="https://img.shields.io/badge/Follow_on_X-111111?style=flat-square&logo=x&logoColor=white" /></a>
+<a href="mailto:huraiz@grezorea.com"><img alt="Email" src="https://img.shields.io/badge/Email_me-BB2430?style=flat-square&logo=gmail&logoColor=white" /></a>
 
-**Language:** HTML · **Areas:** Weather data, forecasting, AI product experience
-
-## Learning, Certificates & Programs
-
-From **2019 through 2026**, I’ve pursued continuous learning alongside hands-on building. I currently hold **212 certificates** across courses and programs, and continue to develop my skills through structured study, technical projects, and applied experimentation.
-
-My learning journey includes courses, programs, and hackathon participation associated with **Google, Meta, IBM, NVIDIA, NASA, the University of Illinois, MIT, Stanford, and LabLab.ai**. These experiences represent learning and community participation; they do not imply a degree or employment with those organizations.
-
-I’m happy to share specific certificate links or credential records on request. A future update can link each certificate directly so visitors can verify the exact course, issuer, and completion date.
-
-## Community & Collaboration
-
-I value staying active in technical communities and participating in events, programs, and hackathons. Meeting builders with different backgrounds helps me exchange ideas, learn new approaches, and grow a broad professional network across AI and software engineering.
-
-I’m especially interested in connecting with people working on **AI agents, LLM products, computer vision, developer tools, and practical software for real-world problems**. If you’re building in these areas or organizing a relevant community project, I’d be glad to connect.
-
-## Connect
-
-**Open to:** thoughtful collaboration, AI engineering conversations, community events, and ambitious product ideas.
-
-[LinkedIn](https://www.linkedin.com/in/muhammadhuraizasghar) · [X](https://x.com/mhuraizasghar) · [Instagram](https://www.instagram.com/muhammad-huraiz-asghar) · [Email](mailto:huraiz@grezorea.com)
-
-<div align="center"><sub>Learning continuously · Building thoughtfully · Sharing what works</sub></div>
+<div align="center"><sub>Curious by nature. Consistent by choice. Building with purpose.</sub></div>
