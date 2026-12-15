@@ -16,7 +16,16 @@ Hi, I'm **Muhammad Huraiz**, an AI engineer and full-stack builder. I design aut
 
 **Location**　 USA · Pakistan · Europe
 
-### `02 / SELECTED WORK`
+### `02 / TECHNOLOGIES`
+
+<div>
+  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111111" />
+  <img alt="HTML" src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img alt="PHP" src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
+</div>
+### `03 / SELECTED WORK`
 
 <table>
 <tr>
@@ -29,17 +38,18 @@ Hi, I'm **Muhammad Huraiz**, an AI engineer and full-stack builder. I design aut
 </tr>
 </table>
 
-### `03 / LEARNING & PROGRAMS`
+### `04 / LEARNING & PROGRAMS`
 
 Continuing professional learning through courses, programs, and hackathons associated with **Google, Meta, IBM, NVIDIA, NASA, University of Illinois, MIT, Stanford**, and **LabLab.ai**.
 
 > Course and program participation; this section does not imply degrees or employment at these organizations. Add credential links here to make each item verifiable.
 
-### `04 / CONNECT`
+### `05 / CONNECT`
 
 Interested in AI engineering, agentic systems, and building useful products.
 
 [LinkedIn](https://www.linkedin.com/in/muhammadhuraizasghar)　·　[X](https://x.com/mhuraizasghar)　·　[Instagram](https://www.instagram.com/muhammad-huraiz-asghar)　·　[huraiz@grezorea.com](mailto:huraiz@grezorea.com)
 
 <div align="center"><sub>Designing intelligent systems. Shipping dependable software.</sub></div>
+
 
