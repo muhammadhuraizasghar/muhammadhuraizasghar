@@ -25,7 +25,7 @@
 
 ---
 
-## 👋 About me
+##  About me
 
 I am **Muhammad Huraiz Asghar**, Founder of **Grezorea** and an AI Engineer building agentic systems, LLM applications, and the evaluation tooling that makes them trustworthy in production. I am studying BS Computational Mathematics and Data Analytics at Air University, and I learn continuously through programs and courses from places like Stanford, MIT, Google, NVIDIA, and NASA.
 
@@ -34,78 +34,23 @@ I am **Muhammad Huraiz Asghar**, Founder of **Grezorea** and an AI Engineer buil
 | AI Engineer, Founder of Grezorea | Agentic systems, LLM applications, vision models | Daily complete, tested, documented projects |
 | BS Computational Mathematics and Data Analytics, Air University | Agent verification, RAG reliability, evaluation tooling | Open source with measured results |
 
-## 🎯 Current focus
+##  Current focus
 
 Every day I take one real problem that breaks flow in personal or organizational work, break it apart, and build a complete, tested, documented project to solve it. My work centers on three questions:
 
-- 🔍 How do agents verify their own output before it reaches a user?
-- 📚 How do LLM answers stay grounded in evidence, with citations that check out?
-- 🧠 How do long-horizon agents keep the context that matters and drop the rest?
+-  How do agents verify their own output before it reaches a user?
+-  How do LLM answers stay grounded in evidence, with citations that check out?
+-  How do long-horizon agents keep the context that matters and drop the rest?
 
-```mermaid
-flowchart LR
-    A[Task] --> B[Agent]
-    B --> C{Verifier}
-    C -- pass --> D[Answer]
-    C -- fail --> E{Budget left?}
-    E -- yes --> B
-    E -- no --> F[Stop and report]
-```
 
-## 🏗️ How I build
 
-Real systems are not built in five steps. This is the web I actually work through, from a raw problem to a released, measured, community-tested project, and back again.
+## How I build
 
-```mermaid
-flowchart TB
-    subgraph Discover["1 · Discover"]
-        A1[Real problem] --> A2[Who feels it]
-        A2 --> A3[Current workaround]
-        A3 --> A4[Cost of failure]
-        A4 --> A5[Scope and non-goals]
-    end
-    subgraph Research["2 · Research"]
-        B1[Papers and docs] --> B2[Existing tools]
-        B2 --> B3[Gaps and trade-offs]
-        B3 --> B4[Threats and edge cases]
-        B4 --> B5[Success criteria]
-    end
-    subgraph Design["3 · Design"]
-        C1[Architecture] --> C2[Contracts and schemas]
-        C2 --> C3[Data flow]
-        C3 --> C4[Failure modes]
-        C4 --> C5[Budgets: time, cost, steps]
-        C5 --> C6[Security and privacy]
-    end
-    subgraph Build["4 · Build"]
-        D1[Core logic] --> D2[CLI / API / UI]
-        D2 --> D3[Examples]
-        D3 --> D4[Error handling]
-        D4 --> D5[Logging and traces]
-    end
-    subgraph Verify["5 · Verify"]
-        E1[Unit tests] --> E2[Integration tests]
-        E2 --> E3[Evaluation suite]
-        E3 --> E4[Adversarial cases]
-        E4 --> E5{Verified?}
-        E5 -- no --> E6[Classify failure]
-        E6 --> E7[Repair inside budget]
-        E7 --> D1
-    end
-    subgraph Release["6 · Release"]
-        F1[README and docs] --> F2[PDF summary]
-        F2 --> F3[CI and Docker]
-        F3 --> F4[License]
-        F4 --> F5[Release notes]
-    end
-    subgraph Grow["7 · Grow"]
-        G1[Community feedback] --> G2[Issues and discussions]
-        G2 --> G3[Improve old projects]
-        G3 --> G4[New research questions]
-    end
-    Discover --> Research --> Design --> Build --> Verify
-    E5 -- yes --> Release --> Grow --> Discover
-```
+Real systems are not built in five steps. My process is closer to how DevOps teams ship software: understand the problem in context, design the system and its contracts, build in small verified increments, test against real failure cases, release with documentation and automation, then learn from users and improve the same system again.
+
+Context matters at every stage. A model, an agent or a tool is only useful when it fits the workflow around it: the data it receives, the people who rely on it, the cost of a wrong answer, the time it has to respond, and the way failures are detected and recovered. That is why my projects include evaluation, logging, budgets, guardrails and clear failure reporting, not only the main feature.
+
+
 
 | Phase | Questions I answer before moving on |
 |---|---|
@@ -117,11 +62,11 @@ flowchart TB
 | Release | Can a stranger install, run, understand and trust it in minutes? |
 | Grow | What did users, issues and discussions teach me for the next version? |
 
-## ⚡ Watch an agent catch its own mistake
+##  Watch an agent catch its own mistake
 
 <img src="profile/trace.svg" alt="Animated trace: the first plan skips a discount, the verifier rejects it, and the repaired plan passes" width="100%" />
 
-## 🚀 Featured projects
+##  Featured projects
 
 | Project | What it does | Measured result |
 |---|---|---|
@@ -131,7 +76,7 @@ flowchart TB
 | [rattle-verified-agent-budget-guard](https://github.com/muhammadhuraizasghar/rattle-verified-agent-budget-guard) | Agent budget guard with a Rust reference and a Rattle contract specification | 16 integration tests + 1 doc-test, incl. a 10,000-operation stress test |
 
 <details>
-<summary><b>🔍 Self-verifying agent runtime</b></summary>
+<summary><b> Self-verifying agent runtime</b></summary>
 <br />
 
 Every step is checked, failures are classified, and the planner repairs its plan inside step, cost and wall-time budgets.
@@ -143,7 +88,7 @@ Every step is checked, failures are classified, and the planner repairs its plan
 </details>
 
 <details open>
-<summary><b>🧠 Context compaction evaluator</b></summary>
+<summary><b> Context compaction evaluator</b></summary>
 <br />
 
 <img src="profile/results.svg" alt="Probe success at 512 tokens: truncation 14.4%, extractive summary 75.6%, retrieval and hybrid 100%" width="100%" />
@@ -162,7 +107,7 @@ Retrieval strategies see the question when they retrieve, so treat their 100% as
 </details>
 
 <details>
-<summary><b>📚 Citation-verified RAG API</b></summary>
+<summary><b> Citation-verified RAG API</b></summary>
 <br />
 
 - Checks each sentence for content-word coverage, exact numbers, entities and negation.
@@ -173,7 +118,7 @@ Retrieval strategies see the question when they retrieve, so treat their 100% as
 </details>
 
 <details>
-<summary><b>🛡️ Agent budget guard</b></summary>
+<summary><b> Agent budget guard</b></summary>
 <br />
 
 - Keeps `spent + reserved <= cap`, and a refused request leaves state unchanged.
@@ -183,7 +128,7 @@ Retrieval strategies see the question when they retrieve, so treat their 100% as
 
 Each project includes design documentation in its `docs/` folder. Projects are free for personal and non-commercial use; commercial use needs permission.
 
-## 🛠️ Technologies
+##  Technologies
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
@@ -197,7 +142,7 @@ Each project includes design documentation in its `docs/` folder. Projects are f
 
 Also: LLM applications, AI agents, computer vision.
 
-## 🐍 Contribution snake
+##  Contribution snake
 
 <div align="center">
   <picture>
@@ -207,7 +152,7 @@ Also: LLM applications, AI agents, computer vision.
 </div>
 
 <details>
-<summary><b>🎓 Learning and certifications</b></summary>
+<summary><b> Learning and certifications</b></summary>
 <br />
 
 - Stanford Code in Place (CS106A), Grade A
@@ -218,7 +163,7 @@ Also: LLM applications, AI agents, computer vision.
 
 </details>
 
-## 🤝 Connect
+##  Connect
 
 - LinkedIn: https://www.linkedin.com/in/muhammadhuraizasghar
 - Email: huraiz@grezorea.com
