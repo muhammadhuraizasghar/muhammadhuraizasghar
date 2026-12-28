@@ -1,19 +1,17 @@
 """Replace the literal '?' separators baked into profile/hero.png with dots.
 
-The middle-dot glyph used for the role/location separators was rendered as
-'?' when the hero was generated. This patches only those four glyphs,
-preserving the portrait and layout. Coordinates are relative to the image
-so the fix works at any export size.
+Coordinates are relative to the image and calibrated against the rendered
+hero: role separators at y=0.537, location separators at x=0.405/0.499.
 """
 from pathlib import Path
 from PIL import Image, ImageDraw
 
 HERO = Path(__file__).resolve().parent.parent / "profile" / "hero.png"
 GLYPHS = [
-    (0.5475, 0.505, 0.008, 0.030),
-    (0.6850, 0.505, 0.008, 0.030),
-    (0.4200, 0.771, 0.007, 0.026),
-    (0.5240, 0.771, 0.007, 0.026),
+    (0.5475, 0.537, 0.010, 0.035),
+    (0.6880, 0.537, 0.010, 0.035),
+    (0.4050, 0.771, 0.009, 0.030),
+    (0.4990, 0.771, 0.009, 0.030),
 ]
 INK = (34, 28, 26)
 
