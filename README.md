@@ -17,9 +17,22 @@
   </picture>
 </div>
 
+<div align="center">
+
+[About](#-about-me) · [System](#-how-i-build) · [Projects](#-featured-projects) · [Stack](#-technologies) · [Learning](#-learning-and-certifications) · [Connect](#-connect)
+
+</div>
+
+---
+
 ## 👋 About me
 
 I am **Muhammad Huraiz Asghar**, Founder of **Grezorea** and an AI Engineer building agentic systems, LLM applications, and the evaluation tooling that makes them trustworthy in production. I am studying BS Computational Mathematics and Data Analytics at Air University, and I learn continuously through programs and courses from places like Stanford, MIT, Google, NVIDIA, and NASA.
+
+| Identity | Focus | Building |
+|---|---|---|
+| AI Engineer, Founder of Grezorea | Agentic systems, LLM applications, vision models | Daily complete, tested, documented projects |
+| BS Computational Mathematics and Data Analytics, Air University | Agent verification, RAG reliability, evaluation tooling | Open source with measured results |
 
 ## 🎯 Current focus
 
@@ -38,6 +51,29 @@ flowchart LR
     E -- yes --> B
     E -- no --> F[Stop and report]
 ```
+
+## 🏗️ How I build
+
+```mermaid
+flowchart TB
+    P[Real problem] --> D[Design and contracts]
+    D --> B[Build]
+    B --> T[Tests and evaluation]
+    T --> V{Verified?}
+    V -- yes --> R[Release with docs]
+    V -- no --> F[Repair inside budget]
+    F --> B
+    R --> C[Community feedback]
+    C --> P
+```
+
+| Layer | What it means in my projects |
+|---|---|
+| Problem | One real workflow failure, clearly scoped |
+| Contracts | Typed inputs, outputs, budgets and failure modes |
+| Verification | Tests, evals, citations, policy checks |
+| Release | README, docs, PDF, CI, license, examples |
+| Iteration | Issues, discussions, improvements to old projects |
 
 ## ⚡ Watch an agent catch its own mistake
 
