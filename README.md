@@ -54,26 +54,68 @@ flowchart LR
 
 ## 🏗️ How I build
 
+Real systems are not built in five steps. This is the web I actually work through, from a raw problem to a released, measured, community-tested project, and back again.
+
 ```mermaid
 flowchart TB
-    P[Real problem] --> D[Design and contracts]
-    D --> B[Build]
-    B --> T[Tests and evaluation]
-    T --> V{Verified?}
-    V -- yes --> R[Release with docs]
-    V -- no --> F[Repair inside budget]
-    F --> B
-    R --> C[Community feedback]
-    C --> P
+    subgraph Discover["1 · Discover"]
+        A1[Real problem] --> A2[Who feels it]
+        A2 --> A3[Current workaround]
+        A3 --> A4[Cost of failure]
+        A4 --> A5[Scope and non-goals]
+    end
+    subgraph Research["2 · Research"]
+        B1[Papers and docs] --> B2[Existing tools]
+        B2 --> B3[Gaps and trade-offs]
+        B3 --> B4[Threats and edge cases]
+        B4 --> B5[Success criteria]
+    end
+    subgraph Design["3 · Design"]
+        C1[Architecture] --> C2[Contracts and schemas]
+        C2 --> C3[Data flow]
+        C3 --> C4[Failure modes]
+        C4 --> C5[Budgets: time, cost, steps]
+        C5 --> C6[Security and privacy]
+    end
+    subgraph Build["4 · Build"]
+        D1[Core logic] --> D2[CLI / API / UI]
+        D2 --> D3[Examples]
+        D3 --> D4[Error handling]
+        D4 --> D5[Logging and traces]
+    end
+    subgraph Verify["5 · Verify"]
+        E1[Unit tests] --> E2[Integration tests]
+        E2 --> E3[Evaluation suite]
+        E3 --> E4[Adversarial cases]
+        E4 --> E5{Verified?}
+        E5 -- no --> E6[Classify failure]
+        E6 --> E7[Repair inside budget]
+        E7 --> D1
+    end
+    subgraph Release["6 · Release"]
+        F1[README and docs] --> F2[PDF summary]
+        F2 --> F3[CI and Docker]
+        F3 --> F4[License]
+        F4 --> F5[Release notes]
+    end
+    subgraph Grow["7 · Grow"]
+        G1[Community feedback] --> G2[Issues and discussions]
+        G2 --> G3[Improve old projects]
+        G3 --> G4[New research questions]
+    end
+    Discover --> Research --> Design --> Build --> Verify
+    E5 -- yes --> Release --> Grow --> Discover
 ```
 
-| Layer | What it means in my projects |
+| Phase | Questions I answer before moving on |
 |---|---|
-| Problem | One real workflow failure, clearly scoped |
-| Contracts | Typed inputs, outputs, budgets and failure modes |
-| Verification | Tests, evals, citations, policy checks |
-| Release | README, docs, PDF, CI, license, examples |
-| Iteration | Issues, discussions, improvements to old projects |
+| Discover | What breaks, for whom, how often, and what does failure cost? |
+| Research | What already exists, where does it fail, and what is the real gap? |
+| Design | What are the contracts, budgets, failure modes and security boundaries? |
+| Build | Is the core small, typed, reusable and runnable by anyone? |
+| Verify | Do tests, evals and adversarial cases prove it, or only demo it? |
+| Release | Can a stranger install, run, understand and trust it in minutes? |
+| Grow | What did users, issues and discussions teach me for the next version? |
 
 ## ⚡ Watch an agent catch its own mistake
 
