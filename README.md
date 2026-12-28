@@ -5,42 +5,142 @@
 <div align="center">
   <a href="https://www.linkedin.com/in/muhammadhuraizasghar"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="https://x.com/mhuraizasghar"><img alt="X" src="https://img.shields.io/badge/X-111111?style=for-the-badge&logo=x&logoColor=white" /></a>
-  <a href="https://www.instagram.com/muhammad-huraiz-asghar"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-C13584?style=for-the-badge&logo=instagram&logoColor=white" /></a>
   <a href="mailto:huraiz@grezorea.com"><img alt="Email" src="https://img.shields.io/badge/Email-BB2430?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </div>
 
-## About me
+<br />
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile/card-dark.svg" />
+    <img src="profile/card-light.svg" alt="Terminal-style profile card with role, stack, contacts and GitHub stats" width="100%" />
+  </picture>
+</div>
+
+## 👋 About me
 
 I am **Muhammad Huraiz Asghar**, Founder of **Grezorea** and an AI Engineer building agentic systems, LLM applications, and the evaluation tooling that makes them trustworthy in production. I am studying BS Computational Mathematics and Data Analytics at Air University, and I learn continuously through programs and courses from places like Stanford, MIT, Google, NVIDIA, and NASA.
 
-## Current focus
+## 🎯 Current focus
 
 Every day I take one real problem that breaks flow in personal or organizational work, break it apart, and build a complete, tested, documented project to solve it. My work centers on three questions:
 
-- How do agents verify their own output before it reaches a user?
-- How do LLM answers stay grounded in evidence, with citations that check out?
-- How do long-horizon agents keep the context that matters and drop the rest?
+- 🔍 How do agents verify their own output before it reaches a user?
+- 📚 How do LLM answers stay grounded in evidence, with citations that check out?
+- 🧠 How do long-horizon agents keep the context that matters and drop the rest?
 
-## Featured projects
+```mermaid
+flowchart LR
+    A[Task] --> B[Agent]
+    B --> C{Verifier}
+    C -- pass --> D[Answer]
+    C -- fail --> E{Budget left?}
+    E -- yes --> B
+    E -- no --> F[Stop and report]
+```
+
+## ⚡ Watch an agent catch its own mistake
+
+<img src="profile/trace.svg" alt="Animated trace: the first plan skips a discount, the verifier rejects it, and the repaired plan passes" width="100%" />
+
+## 🚀 Featured projects
 
 | Project | What it does | Measured result |
 |---|---|---|
-| [self-verifying-agent-runtime](https://github.com/muhammadhuraizasghar/self-verifying-agent-runtime) | Agent runtime with a verifier step in the loop and budget-aware repair | Task success 50% to 100% with verifier on |
-| [agent-context-compaction-evaluator](https://github.com/muhammadhuraizasghar/agent-context-compaction-evaluator) | Benchmarks context-compaction strategies for long-horizon agents | Truncation 14-15% vs extractive summary 75.6% probe success at 512 tokens |
-| [citation-verified-rag-api](https://github.com/muhammadhuraizasghar/citation-verified-rag-api) | RAG API that verifies every claim against its citations and abstains when evidence is weak | Citation precision 0.909, abstention accuracy 0.963 |
-| [rattle-verified-agent-budget-guard](https://github.com/muhammadhuraizasghar/rattle-verified-agent-budget-guard) | Agent budget guard specified with Rattle requires/ensures contracts, runnable Rust reference | 16 tests, invariants held over 10,000 operations |
+| [self-verifying-agent-runtime](https://github.com/muhammadhuraizasghar/self-verifying-agent-runtime) | Agent runtime with a verifier in the loop and budget-aware repair | Task success 5/10 → 10/10 with verifier on |
+| [agent-context-compaction-evaluator](https://github.com/muhammadhuraizasghar/agent-context-compaction-evaluator) | Benchmarks context-compaction strategies for long-horizon agents | Extractive summary 75.6% vs truncation 14–15% at 512 tokens |
+| [citation-verified-rag-api](https://github.com/muhammadhuraizasghar/citation-verified-rag-api) | RAG API that checks each claim against its citations and abstains on weak evidence | Citation precision 0.909, abstention accuracy 0.963 |
+| [rattle-verified-agent-budget-guard](https://github.com/muhammadhuraizasghar/rattle-verified-agent-budget-guard) | Agent budget guard with a Rust reference and a Rattle contract specification | 16 integration tests + 1 doc-test, incl. a 10,000-operation stress test |
 
-Each project ships with tests, CI, design documentation, and a project document in its `docs/` folder. Projects are free for personal and non-commercial use; commercial use needs permission.
+<details>
+<summary><b>🔍 Self-verifying agent runtime</b></summary>
+<br />
 
-## Technologies I work with
+Every step is checked, failures are classified, and the planner repairs its plan inside step, cost and wall-time budgets.
 
-Python, TypeScript, Rust, FastAPI, React, Node.js, PostgreSQL, Docker, GitHub Actions, LLM applications, AI agents, computer vision.
+- Verifiers check output schemas, detect no-progress loops and recompute expected results from task inputs.
+- Turning the verifier on raised mean attempts from 1.00 to 1.50 and mean cost units from 1.50 to 2.50.
+- Python 3.11+, no runtime dependencies in the core. Measured on a bundled deterministic suite of 10 tasks.
 
-## Learning
+</details>
 
-Stanford Code in Place (CS106A, Grade A), NASA Open Science Essentials, NVIDIA Omniverse Developer, and certifications from Google, Microsoft, IBM, Meta, and the University of Illinois, alongside coursework and community participation in Google Developer Groups.
+<details open>
+<summary><b>🧠 Context compaction evaluator</b></summary>
+<br />
 
-## Connect
+<img src="profile/results.svg" alt="Probe success at 512 tokens: truncation 14.4%, extractive summary 75.6%, retrieval and hybrid 100%" width="100%" />
+
+Plants facts in seeded synthetic transcripts, compacts them, then probes which facts survived.
+
+| Strategy (512 tokens) | Probe success |
+|---|---|
+| Head, tail or head+tail truncation | 14.4–15.0% |
+| Extractive summary | 75.6% |
+| Retrieval memory | 100% |
+| Hybrid summary + retrieval | 100% |
+
+Retrieval strategies see the question when they retrieve, so treat their 100% as a best case on this benchmark.
+
+</details>
+
+<details>
+<summary><b>📚 Citation-verified RAG API</b></summary>
+<br />
+
+- Checks each sentence for content-word coverage, exact numbers, entities and negation.
+- Abstains with an explicit reason when the evidence is insufficient.
+- TF-IDF baseline that needs no API keys, with FastAPI for the HTTP layer.
+- Evaluated on 27 labelled questions over a 9-document sample corpus.
+
+</details>
+
+<details>
+<summary><b>🛡️ Agent budget guard</b></summary>
+<br />
+
+- Keeps `spent + reserved <= cap`, and a refused request leaves state unchanged.
+- The Rust reference is tested. The Rattle specification has **not yet been compiled or proved**.
+
+</details>
+
+Each project includes design documentation in its `docs/` folder. Projects are free for personal and non-commercial use; commercial use needs permission.
+
+## 🛠️ Technologies
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+
+Also: LLM applications, AI agents, computer vision.
+
+## 🐍 Contribution snake
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/muhammadhuraizasghar/muhammadhuraizasghar/output/snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/muhammadhuraizasghar/muhammadhuraizasghar/output/snake.svg" alt="Snake eating my contribution graph" width="100%" />
+  </picture>
+</div>
+
+<details>
+<summary><b>🎓 Learning and certifications</b></summary>
+<br />
+
+- Stanford Code in Place (CS106A), Grade A
+- NASA Open Science Essentials
+- NVIDIA Omniverse Developer
+- Certifications from Google, Microsoft, IBM, Meta, and the University of Illinois
+- Coursework and community participation in Google Developer Groups
+
+</details>
+
+## 🤝 Connect
 
 - LinkedIn: https://www.linkedin.com/in/muhammadhuraizasghar
 - Email: huraiz@grezorea.com
