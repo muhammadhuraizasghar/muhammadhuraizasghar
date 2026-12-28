@@ -8,10 +8,14 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - run: pip install pillow
+      # Start from the original unpatched hero (015000e) so reruns are clean.
+      - run: git show 015000e:profile/hero.png > profile/hero.png
       - run: python scripts/fix_hero_separators.py
       - name: Commit patched hero
         run: |
